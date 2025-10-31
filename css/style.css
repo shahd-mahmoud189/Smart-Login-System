@@ -1,0 +1,53 @@
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.bg-main{
+    background-color: #24353F !important;
+}
+
+.text-color{
+    color: #17A2B8;
+}
+
+.box-shadow{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+.box-shadow .btn{
+    color: #17A2B8;
+    border-color: #17A2B8;
+}
+
+.box-shadow .btn:hover{
+    background-color: #17A2B8;
+    color: white;
+}
+
+.form-control:focus{
+    box-shadow: none;
+}
+
+.form-control::placeholder {
+  color: #B6B6B6;
+  opacity: 1;
+}
+
+.navbar{
+    box-shadow: rgb(0, 0, 0) -5px 2px 54px -9px;
+}
+
+.navbar-toggler-icon{
+    background-image: url(data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgMzAgMzAnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zyc+PHBhdGggc3Ryb2tlPSdyZ2JhKDI1NSwgMjU1LCAyNTUsIDAuNSknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbWl0ZXJsaW1pdD0nMTAnIGQ9J000IDdoMjJNNCAxNWgyMk00IDIzaDIyJy8+PC9zdmc+);
+}
+
+.navbar-toggler {
+    color: rgba(255, 255, 255, 0.5);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+    border: 1px solid white;
+}
